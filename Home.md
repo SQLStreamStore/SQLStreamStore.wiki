@@ -8,3 +8,7 @@ Welcome to the SqlStreamStore wiki!
 
 
 [SqlStreamStore.HAL](https://github.com/mat-mcloughlin/SqlStreamStore.HAL)
+
+## Compare with other Event Store implementations 
+
+See answer on [SQLStreamStore vs NEventStore vs EventStore #108](https://github.com/SQLStreamStore/SQLStreamStore/issues/108#issuecomment-348154346)
