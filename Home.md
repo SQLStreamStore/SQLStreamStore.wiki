@@ -12,3 +12,6 @@ Welcome to the SqlStreamStore wiki!
 ## Compare with other Event Store implementations 
 
 See answer on [SQLStreamStore vs NEventStore vs EventStore #108](https://github.com/SQLStreamStore/SQLStreamStore/issues/108#issuecomment-348154346)
+
+## Diagram of AppendToStream flow
+![Diagram of AppendToStream flow](https://github.com/SQLStreamStore/SQLStreamStore/blob/master/docs/MaxCount.png)
