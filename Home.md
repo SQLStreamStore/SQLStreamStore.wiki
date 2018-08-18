@@ -4,7 +4,7 @@ Welcome to the SqlStreamStore wiki!
 
 [Web Hooks Publisher and Subscriber](https://github.com/damianh/WebHooksWithSqlStreamStore) (targets full .Net)
 
-[Memento (documents / snapshots) Persistence](https://github.com/damianh/MementoPersistence) (targets full .Net)
+[Memento(documents/snapshots) Persistence](https://github.com/damianh/MementoPersistence) (targets full .Net)
 
 
 [SqlStreamStore.HAL](https://github.com/mat-mcloughlin/SqlStreamStore.HAL)
