@@ -24,3 +24,7 @@ In general, you want to do paging over your stream(s) with a page value of `1 < 
 Your message types will outlive your .net CLR types. Moving events along namespaces will break stuff. 
 
 As an alternative, use a dictionary/map between your message types and the CLR type you want to deserialize your message into.
+
+## Q: What is a stream?
+
+See article at https://eventstore.org/blog/20130210/the-cost-of-creating-a-stream/
