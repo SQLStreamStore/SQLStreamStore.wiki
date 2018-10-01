@@ -28,3 +28,8 @@ As an alternative, use a dictionary/map between your message types and the CLR t
 ## Q: What is a stream?
 
 In the Event Store streams are like documents in a document database. See more details in the article at https://eventstore.org/blog/20130210/the-cost-of-creating-a-stream/
+
+
+## Q: Why StreamMessage.GetJsonData is a delegate returning Task<string> Instead of simple string property ?
+When prefetch is turned off this will result in a call to the server. 
+From https://github.com/SQLStreamStore/SQLStreamStore/pull/49#issue-92659628
