@@ -7,7 +7,7 @@ Welcome to the SqlStreamStore wiki!
 [Memento(documents/snapshots) Persistence](https://github.com/damianh/MementoPersistence) (targets full .Net)
 
 
-[SqlStreamStore.HAL](https://github.com/mat-mcloughlin/SqlStreamStore.HAL) -no updates since 3 April 2017
+[SqlStreamStore.HAL](https://github.com/SQLStreamStore/SQLStreamStore.HAL) Fully RESTful HTTP Server for SQL Stream Store
 
 ## Compare with other Event Store implementations 
 
