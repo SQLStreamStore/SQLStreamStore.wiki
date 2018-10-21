@@ -1,5 +1,9 @@
 The database structure  SqlStreamStore.MsSql  consists of 2 tables. (The structure is internal implementation and may be changed in future versions)  
- ![SqlStreamsTablesDiagram](https://pasteboard.co/HJtwmsS.png)
+ 
+See [Diagram](https://pasteboard.co/HJtC0tV.png ).  
+![](https://pasteboard.co/HJtC0tV.png?raw=true  "Diagram")
+
+
 
 `SELECT *   FROM [dbo].[Streams]  `
 `Id            IdOriginal             IdInternal            Version Position`
