@@ -1,14 +1,15 @@
-The database structure  SqlStreamStore.MsSql  consists of 2 tables. (The structure is internal implementation and may be changed in future versions)  
+The current  (NuGet 1.1.2) database structure  SqlStreamStore.MsSqlconsists of 2 tables.  It refers as MsSql schema v2.  
+(Note that the schema is internal implementation and will be changed in future versions. Upcoming package will have schema v3 with changes described in https://github.com/SQLStreamStore/SQLStreamStore/pull/140 )
  
-See [Diagram](https://pasteboard.co/HJtC0tV.png ).  
+See the current schema v2 [Diagram](https://pasteboard.co/HJtC0tV.png ).  
 ![](https://pasteboard.co/HJtC0tV.png?raw=true  "Diagram")
 
 
 
-`SELECT *   FROM [dbo].[Streams]  `
+`SELECT *   FROM [dbo].[Streams]  `  
 `Id            IdOriginal             IdInternal            Version Position`
 
-`SELECT *  FROM [dbo].[Messages]  `
+`SELECT *  FROM [dbo].[Messages]  `   
 `StreamIdInternal       StreamVersion  Position      Id           Created Type      JsonData         JsonMetadata`
 
 ## Description of different  columns:
@@ -28,4 +29,3 @@ Created -UTC time when saved to database
 Type -type of event, e.g.  “ItineraryCreated”  
 JsonData =serialised message content data, not necessary json  
 JsonMetadata- metadata  
-
