@@ -1,4 +1,4 @@
-The current  (NuGet 1.1.2) database structure  SqlStreamStore.MsSqlconsists of 2 tables.  It refers as MsSql schema v2.  
+The current  (NuGet 1.1.2) database structure  SqlStreamStore.MsSql consists of 2 tables.  It refers as MsSql schema v2.  
 (Note that the schema is internal implementation and will be changed in future versions. Upcoming package will have schema v3 with changes described in https://github.com/SQLStreamStore/SQLStreamStore/pull/140 )
  
 See the current schema v2 [Diagram](https://pasteboard.co/HJtC0tV.png ).  
