@@ -1,5 +1,7 @@
 Welcome to the SqlStreamStore wiki!
 
+See also documentation at [https://sqlstreamstore.readthedocs.io/en/latest/](https://sqlstreamstore.readthedocs.io/en/latest/)
+
 ## Examples of use: 
 
 [Web Hooks Publisher and Subscriber](https://github.com/damianh/WebHooksWithSqlStreamStore) (targets full .Net)
